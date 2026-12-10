@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "CerN/CT+ajMxEulHKziswX40tDix2xL8Hol+AYrbP/8DKfPVeI/rUmVVS6nm/KmNK+xWGRsBh6UF7YdIVvZjyg==",
+  "dgSpecHash": "RzrXRykv+Sw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\everl\\source\\repos\\PruebaTecnica\\ExampleHex.Dominio\\ExampleHex.Infraestrucutra.Datos\\ExampleHex.Infraestrucutra.Datos.csproj",
+  "projectFilePath": "C:\\Users\\everl\\Desktop\\Programacion\\Hex\\PlantillaHex\\ExampleHex.Infraestrucutra.Datos\\ExampleHex.Infraestrucutra.Datos.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\everl\\.nuget\\packages\\microsoft.csharp\\4.5.0\\microsoft.csharp.4.5.0.nupkg.sha512",
     "C:\\Users\\everl\\.nuget\\packages\\microsoft.data.sqlclient\\2.0.1\\microsoft.data.sqlclient.2.0.1.nupkg.sha512",
@@ -98,7 +98,10 @@
     "C:\\Users\\everl\\.nuget\\packages\\system.xml.xdocument\\4.3.0\\system.xml.xdocument.4.3.0.nupkg.sha512",
     "C:\\Users\\everl\\.nuget\\packages\\system.xml.xmldocument\\4.3.0\\system.xml.xmldocument.4.3.0.nupkg.sha512",
     "C:\\Users\\everl\\.nuget\\packages\\system.xml.xmlserializer\\4.3.0\\system.xml.xmlserializer.4.3.0.nupkg.sha512",
-    "C:\\Users\\everl\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\5.0.12\\microsoft.netcore.app.host.win-x64.5.0.12.nupkg.sha512"
+    "C:\\Users\\everl\\.nuget\\packages\\microsoft.netcore.app.ref\\5.0.0\\microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\everl\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\5.0.0\\microsoft.windowsdesktop.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\everl\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\5.0.0\\microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\everl\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\5.0.17\\microsoft.netcore.app.host.win-x64.5.0.17.nupkg.sha512"
   ],
   "logs": []
 }

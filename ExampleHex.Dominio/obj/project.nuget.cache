@@ -1,10 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "IQk2UKkQdrQ/7seumJZDY6892E0y6fp3s6RvGf01fj3hCflmBotWtbYOBTW+8A3tmUuxYTkV/+tgYhYgF+B4HA==",
+  "dgSpecHash": "/QKy7K9rXz0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\everl\\source\\repos\\PruebaTecnica\\ExampleHex.Dominio\\ExampleHex.Dominio\\ExampleHex.Dominio.csproj",
+  "projectFilePath": "C:\\Users\\everl\\Desktop\\Programacion\\Hex\\PlantillaHex\\ExampleHex.Dominio\\ExampleHex.Dominio.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\everl\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\5.0.12\\microsoft.netcore.app.host.win-x64.5.0.12.nupkg.sha512"
+    "C:\\Users\\everl\\.nuget\\packages\\microsoft.netcore.app.ref\\5.0.0\\microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\everl\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\5.0.0\\microsoft.windowsdesktop.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\everl\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\5.0.0\\microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\everl\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\5.0.17\\microsoft.netcore.app.host.win-x64.5.0.17.nupkg.sha512"
   ],
   "logs": []
 }
