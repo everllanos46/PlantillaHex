@@ -20,6 +20,18 @@ dotnet run --project ExampleHex.Infraestructura.API
 
 Documentación de la API en `/swagger`.
 
+## Instalar (una sola vez)
+
+```powershell
+winget install -e --id Git.Git
+winget install -e --id Microsoft.DotNet.SDK.5
+winget install -e --id Microsoft.SQLServer.2022.Express
+```
+
+## Base de datos
+
+SQL Server, base `HexBd`. No hay migraciones ni copia: hay que crear las tablas a partir de las entidades.
+
 ---
 
 _Guía escrita a partir de la lectura del código. Los pasos no se han probado._
